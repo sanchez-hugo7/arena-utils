@@ -1,0 +1,8 @@
+dist/
+*.tmp
+target/
+*.orig
+.vscode/
+coverage/
+*.tar.gz
+.env
